@@ -57,14 +57,20 @@
 
     // 3) Listen for clicks on the button
     cookieBtn.addEventListener("click", function () {
-        // Increase the click counter
         clicks++;
-
-        // Update the counter text on the page
         counterDisplay.textContent = "Clicks: " + clicks;
 
-        // Basic message
-        messageDisplay.textContent = "Keep clicking!";
+        if (clicks === 10) {
+            messageDisplay.textContent = "You’re just getting started!";
+        } else if (clicks === 25) {
+            messageDisplay.textContent = "Wow, that’s a lot of cookies!";
+        } else if (clicks === 50) {
+            messageDisplay.textContent = "Are you still clicking?";
+        } else if (clicks === 100) {
+            messageDisplay.textContent = "You win! Maybe take a break 😅";
+        } else if (clicks < 10) {
+            messageDisplay.textContent = "Keep going...";
+        }
     });
 </script>
 
