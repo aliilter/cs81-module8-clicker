@@ -62,15 +62,20 @@
 
         if (clicks === 10) {
             messageDisplay.textContent = "You’re just getting started!";
+            document.body.style.backgroundColor = "#fef3c7";
         } else if (clicks === 25) {
             messageDisplay.textContent = "Wow, that’s a lot of cookies!";
+            document.body.style.backgroundColor = "#dbeafe";
         } else if (clicks === 50) {
             messageDisplay.textContent = "Are you still clicking?";
+            document.body.style.backgroundColor = "#dcfce7";
         } else if (clicks === 100) {
             messageDisplay.textContent = "You win! Maybe take a break 😅";
+            document.body.style.backgroundColor = "#fce7f3";
         } else if (clicks < 10) {
             messageDisplay.textContent = "Keep going...";
         }
+
     });
 </script>
 
