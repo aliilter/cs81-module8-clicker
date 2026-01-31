@@ -45,5 +45,29 @@
 
 <!-- Message area -->
 <div id="message">Click the cookie to begin!</div>
+
+<script>
+    // 1) Select DOM elements
+    const cookieBtn = document.getElementById("cookieBtn");
+    const counterDisplay = document.getElementById("counter");
+    const messageDisplay = document.getElementById("message");
+
+    // 2) Create a variable to track clicks
+    let clicks = 0;
+
+    // 3) Listen for clicks on the button
+    cookieBtn.addEventListener("click", function () {
+        // Increase the click counter
+        clicks++;
+
+        // Update the counter text on the page
+        counterDisplay.textContent = "Clicks: " + clicks;
+
+        // Basic message
+        messageDisplay.textContent = "Keep clicking!";
+    });
+</script>
+
+
 </body>
 </html>
